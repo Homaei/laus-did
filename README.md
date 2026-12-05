@@ -244,7 +244,7 @@ venv-py312/bin/python figures/make_figures.py
 - The first command rewrites `results/rev1/phase2_v2/stats/phase2_v2_stats.json` and the two CSV files; the regenerated JSON is identical to the stored one.
 - The second command regenerates `figures/fig3_detection_curve.pdf` and `figures/fig4_detection_vs_response.pdf` from those CSV files.
 - The PNG files in `figures/` are rasterized copies of the PDFs, used only to display the figures in this README; `make_figures.py` does not rewrite them.
-- The CPU jobs and extras are listed in [Section 1](#2-what-is-reproduced).
+- The CPU jobs and extras are listed in [Section 2](#2-what-is-reproduced).
 - Running the statistics script without arguments produces the statistics of the ablation configuration in `results/rev1/phase2/stats/`.
 
 ### (c) Full re-run with the LLM
