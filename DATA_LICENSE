@@ -1,0 +1,12 @@
+Data licence
+
+The data, results and figures in this repository are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+This covers results/, the memo stores results/rev1/prompts.sqlite and
+.prompt_cache/prompts.sqlite, logs/, scratch/task1_*.json and figures/*.pdf.
+The source code is licensed separately under the Apache License 2.0 (LICENSE).
+
+Attribution: cite the Zenodo record, doi:10.5281/zenodo.NNNNNNN, and the
+accompanying manuscript (see README.md, Section 11).

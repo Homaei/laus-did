@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+type: software
+title: "Replication Package for \"Defense-in-Depth at the Perception-Reasoning Interface of LLM-Centric Agentic UAV Swarms\""
+version: v1.0.0
+doi: 10.5281/zenodo.NNNNNNN
+url: "https://doi.org/10.5281/zenodo.NNNNNNN"
+license: Apache-2.0
+publisher:
+  name: Zenodo
+authors:
+  - family-names: Homaei
+    given-names: Mohammadhossein
+    email: homaei@ieee.org
+  - family-names: Emami
+    given-names: Yousef
+  - family-names: Homayoun
+    given-names: Sajad
+  - family-names: Taheri
+    given-names: Rahim
+  - family-names: Zhou
+    given-names: Hao
+  - family-names: "Gutiérrez Gaitán"
+    given-names: Miguel
+  - family-names: Wei
+    given-names: Bo
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.NNNNNNN
+    description: Zenodo record of this software and data
+preferred-citation:
+  type: article
+  title: "Defense-in-Depth at the Perception-Reasoning Interface of LLM-Centric Agentic UAV Swarms"
+  journal: "IEEE Transactions on Vehicular Technology"
+  status: submitted
+  year: 2026
+  authors:
+    - family-names: Homaei
+      given-names: Mohammadhossein
+    - family-names: Emami
+      given-names: Yousef
+    - family-names: Homayoun
+      given-names: Sajad
+    - family-names: Taheri
+      given-names: Rahim
+    - family-names: Zhou
+      given-names: Hao
+    - family-names: "Gutiérrez Gaitán"
+      given-names: Miguel
+    - family-names: Wei
+      given-names: Bo

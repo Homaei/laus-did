@@ -1,0 +1,21 @@
+# exact `pip freeze --path` at package build, tag tvt-r1-replication (e8d0846fd98c6f725df3622b066ff6e26f0b7165)
+# interpreter: Python 3.12.3 (uv-managed CPython)
+# site-packages: venv-py312 (CPU: tests, statistics, cache-only replay, figures)
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+iniconfig==2.3.1
+kiwisolver==1.5.1
+matplotlib==3.10.0
+mpmath==1.3.0
+numpy==2.3.5
+packaging==26.4
+pillow==12.3.0
+pluggy==1.7.0
+Pygments==2.21.0
+pyparsing==3.3.3
+pytest==9.1.1
+python-dateutil==4.0.0
+scipy==1.18.1
+sympy==1.14.0
+tzdata==2026.6

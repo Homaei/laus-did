@@ -1,0 +1,17 @@
+# environments and caches
+venv/
+venv-py312/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# model weights and binary checkpoints
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+
+# build output
+dist/
