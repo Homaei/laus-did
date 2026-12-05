@@ -3,8 +3,8 @@ message: "If you use this software or data, please cite it as below."
 type: software
 title: "Replication Package for \"Defense-in-Depth at the Perception-Reasoning Interface of LLM-Centric Agentic UAV Swarms\""
 version: v1.0.0
-doi: 10.5281/zenodo.NNNNNNN
-url: "https://doi.org/10.5281/zenodo.NNNNNNN"
+doi: 10.5281/zenodo.24861700
+url: "https://doi.org/10.5281/zenodo.24861700"
 license: Apache-2.0
 publisher:
   name: Zenodo
@@ -26,7 +26,7 @@ authors:
     given-names: Bo
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.NNNNNNN
+    value: 10.5281/zenodo.24861700
     description: Zenodo record of this software and data
 preferred-citation:
   type: article

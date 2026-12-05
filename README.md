@@ -1,5 +1,7 @@
 # Defense-in-Depth at the Perception-Reasoning Interface of LLM-Centric Agentic UAV Swarms
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24861700.svg)](https://doi.org/10.5281/zenodo.24861700)
+
 This repository holds the simulator, the defense architecture, the adversaries, the experiment drivers and the complete per-seed results for a study of observation-integrity attacks on an LLM-based UAV-swarm scheduler. The scheduler is a closed-loop agent: UAVs collect data from ground sensors, and a large language model (Qwen3-8B, AWQ) assigns UAVs to sensors once per slot, from a structured observation of backlog, residual energy and path loss. Five defense layers sit at the interface between perception and reasoning:
 - L1, provenance and admissibility;
 - L2, cross-modal consistency;
@@ -13,7 +15,7 @@ They are evaluated against a ladder of adversaries, each able to bypass the laye
 
 **Cite as:**
 - **The paper:** M. Homaei, Y. Emami, S. Homayoun, R. Taheri, H. Zhou, M. Gutiérrez Gaitán and B. Wei, "Defense-in-Depth at the Perception-Reasoning Interface of LLM-Centric Agentic UAV Swarms," submitted to *IEEE Transactions on Vehicular Technology*, 2026.
-- **This repository and data:** the same authors, *Replication Package for "Defense-in-Depth at the Perception-Reasoning Interface of LLM-Centric Agentic UAV Swarms"*, Zenodo, 2026, doi:[10.5281/zenodo.NNNNNNN](https://doi.org/10.5281/zenodo.NNNNNNN).
+- **This repository and data:** the same authors, *Replication Package for "Defense-in-Depth at the Perception-Reasoning Interface of LLM-Centric Agentic UAV Swarms"*, Zenodo, 2026, doi:[10.5281/zenodo.24861700](https://doi.org/10.5281/zenodo.24861700).
 - BibTeX is in [Section 11](#11-licence-citation-and-contact).
 
 ## 2. What is reproduced
@@ -404,8 +406,8 @@ The expected result is `61 passed`. The suite includes the regression test `test
   year      = {2026},
   publisher = {Zenodo},
   version   = {v1.0.0},
-  doi       = {10.5281/zenodo.NNNNNNN},
-  url       = {https://doi.org/10.5281/zenodo.NNNNNNN}
+  doi       = {10.5281/zenodo.24861700},
+  url       = {https://doi.org/10.5281/zenodo.24861700}
 }
 ```
 

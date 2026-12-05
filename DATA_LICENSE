@@ -8,5 +8,5 @@ This covers results/, the memo stores results/rev1/prompts.sqlite and
 .prompt_cache/prompts.sqlite, logs/, scratch/task1_*.json and figures/*.pdf.
 The source code is licensed separately under the Apache License 2.0 (LICENSE).
 
-Attribution: cite the Zenodo record, doi:10.5281/zenodo.NNNNNNN, and the
+Attribution: cite the Zenodo record, doi:10.5281/zenodo.24861700, and the
 accompanying manuscript (see README.md, Section 11).
