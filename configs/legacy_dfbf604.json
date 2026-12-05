@@ -1,0 +1,14 @@
+{
+ "_comment": "Reproduces commit dfbf604 (the code that wrote results/phase4/grid.json) exactly: every rev1 flag at its legacy value.",
+ "policy": {"kind": "vllm"},
+ "rev1": {
+  "position_source": "observation",
+  "freshness": "counter_only",
+  "audit": "in_memory",
+  "record_separate": false,
+  "anchor_mode": "dfbf604",
+  "l3_cumulative": "off",
+  "l5_rule": "rate_partial_window",
+  "recovery": "stale_hold"
+ }
+}

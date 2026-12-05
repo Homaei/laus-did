@@ -1,0 +1,23 @@
+{
+ "_comment": "Revision-1 canonical configuration: every new behaviour on except the imputation option (F8), which stays stale_hold. Keys are simulation keys.",
+ "policy": {"kind": "vllm"},
+ "rev1": {
+  "position_source": "nav_channel",
+  "sigma_pos_m": 0.0,
+  "nav_keys_hex": ["2dcc3ae290f48998277033f4bad3e92d399c328cd3d0f3c192a1050f2279ad0b",
+                   "3aad1a9f1cc3a32624dd60ee7d64a50761e126283355dc6fbff826f730282f61",
+                   "b0356d267e35b4e17bc730060829d81882b61f6533a3b60f7f6c60fe547bbcd2"],
+  "freshness": "slot_and_counter",
+  "mac_key_hex": "7a7afe95b4231134a9523bec19eeb39203c6b00a35f4a44379825d06b6b7fdd3",
+  "audit": "external_writer",
+  "audit_dir": "results/rev1/audit",
+  "record_separate": true,
+  "anchor_mode": "last_accepted",
+  "l3_cumulative": "on",
+  "l5_rule": "weighted_two_window",
+  "long_window": 20,
+  "long_alpha": 0.01,
+  "long_min_m": 3,
+  "recovery": "stale_hold"
+ }
+}
