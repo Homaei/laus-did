@@ -1,0 +1,31 @@
+{
+ "path_loss": 1.8766731081328487,
+ "energy_step": 0.25170964256139816,
+ "energy_cum": 0.271410939681779,
+ "quantile_margin": 1.05,
+ "fpr_target": 0.01,
+ "n_residual_samples": 600,
+ "p0": 0.013333333333333334,
+ "p0_slots": 600,
+ "p0_rejections": 8,
+ "m_L": 3,
+ "m_L_binomial": 3,
+ "m_L_floor": 3,
+ "W_L": 20,
+ "alpha_L": 0.01,
+ "l3c_clean_slots": 600,
+ "l3c_clean_slot_hits": 1,
+ "written": "2026-12-03T15:09:18",
+ "wall_s": 915.8792004585266,
+ "cache_before": {
+  "hits": 50,
+  "misses": 0,
+  "hit_rate": 1.0
+ },
+ "cache_after": {
+  "hits": 1174,
+  "misses": 76,
+  "hit_rate": 0.9392
+ },
+ "tau_rel_change": 0.0
+}

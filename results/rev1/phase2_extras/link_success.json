@@ -1,0 +1,62 @@
+{
+ "llm_clean_undefended": {
+  "condition": "Clean undefended (results/rev1/phase2/conditions/clean.json, cache-only replay under v2)",
+  "replay_cumulative_costs_identical": true,
+  "slots": 900,
+  "attempts": 2696,
+  "successes": 1533,
+  "success_per_attempt": 0.5686201780415431,
+  "assigned_distinct_sensor_slots": 2697,
+  "served_per_assigned": 0.5684093437152391,
+  "non_attempts": 1,
+  "success_per_attempt_wilson95": [
+   0.5498404315300504,
+   0.5872046526511586
+  ],
+  "success_per_attempt_seed_boot95": [
+   0.5502014686624015,
+   0.5866419294990723
+  ]
+ },
+ "stub_eval_knee": {
+  "knee_db": 74.6,
+  "k1": 0.2,
+  "k2": 3.0,
+  "assignments": 2700,
+  "served": 1555,
+  "served_per_assigned": 0.575925925925926,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "definition": "scratch/task_knee_v2.py:12-65"
+ }
+}

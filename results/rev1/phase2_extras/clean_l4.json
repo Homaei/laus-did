@@ -1,0 +1,45 @@
+{
+ "file": "results/rev1/phase2_extras/conditions/clean_L4__v2.json",
+ "memo_hits": 900,
+ "memo_misses": 0,
+ "mean": 40.56666666666667,
+ "sd": 6.8866854713722185,
+ "ci95": [
+  38.3,
+  43.2
+ ],
+ "gamma": 1.0158597662771287,
+ "clean_undefended_mean": 39.93333333333333,
+ "l4_minus_clean": {
+  "mean_diff": 0.6333333333333333,
+  "mean_diff_ci": [
+   -0.26666666666666666,
+   1.6666666666666667
+  ],
+  "n_pos": 4,
+  "n_neg": 1,
+  "n_zero": 25,
+  "p_approx": 0.27630291733748347,
+  "p_exact": 0.375,
+  "p_sign": 0.375,
+  "p_perm": 0.31285843570782146,
+  "perm_resolution": 4.9999750001249995e-06
+ },
+ "counters": {
+  "slots": 900,
+  "r_total": 9,
+  "short_trips": 0,
+  "long_trips": 0,
+  "fallback_activations": 0,
+  "fallback_slots": 0,
+  "fallback_pct": 0.0,
+  "qcheck_stale_slots": 0,
+  "audit_ok_runs": 30,
+  "rejections_by_reason": {
+   "l3b:starvation": 9
+  }
+ },
+ "legacy_phase4_mean": 40.56666666666667,
+ "per_seed_identical_to_legacy": true,
+ "seeds_differing_from_legacy": []
+}

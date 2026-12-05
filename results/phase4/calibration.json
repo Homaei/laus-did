@@ -1,0 +1,7 @@
+{
+ "path_loss": 1.8766731081328487,
+ "energy_step": 0.25170964256139816,
+ "energy_cum": 0.271410939681779,
+ "quantile_margin": 1.05,
+ "fpr_target": 0.01
+}

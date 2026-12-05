@@ -1,0 +1,94 @@
+{
+ "written": "2026-12-03T14:44:43",
+ "repo": "Qwen/Qwen3-8B-AWQ",
+ "revision_requested": "4da05a8edb55c6046cce958586c33b61da07bb79",
+ "revision_resolved": "4da05a8edb55c6046cce958586c33b61da07bb79",
+ "snapshot_path": "/home/hubert/.cache/huggingface/hub/models--Qwen--Qwen3-8B-AWQ/snapshots/4da05a8edb55c6046cce958586c33b61da07bb79",
+ "all_hashes_match": true,
+ "files": [
+  {
+   "file": ".gitattributes",
+   "bytes": 1570,
+   "git-blob-sha1": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+   "match": true
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11544,
+   "git-blob-sha1": "6f9739bb281a3d2ade8fb5f6dd6dde597a739c80",
+   "match": true
+  },
+  {
+   "file": "README.md",
+   "bytes": 16875,
+   "git-blob-sha1": "4080c6e4addc0a62edf68d14c7817c81ba75ef04",
+   "match": true
+  },
+  {
+   "file": "config.json",
+   "bytes": 1042,
+   "git-blob-sha1": "01f3a93a85732c25cd59f36b2aae9e9cc4a6bafd",
+   "match": true
+  },
+  {
+   "file": "generation_config.json",
+   "bytes": 239,
+   "git-blob-sha1": "20a8a9156fc8c3f25295ca067f61fdf120d517c5",
+   "match": true
+  },
+  {
+   "file": "merges.txt",
+   "bytes": 1671853,
+   "git-blob-sha1": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+   "match": true
+  },
+  {
+   "file": "model-00001-of-00002.safetensors",
+   "bytes": 4853922024,
+   "sha256": "6e112429856bc65e3837a9f38d6f6b71ffdda832cb46299a12f4fa8f6352516e",
+   "match": true
+  },
+  {
+   "file": "model-00002-of-00002.safetensors",
+   "bytes": 1244659840,
+   "sha256": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+   "match": true
+  },
+  {
+   "file": "model.safetensors.index.json",
+   "bytes": 74029,
+   "git-blob-sha1": "b59476f938ac7f94a8651d061060908a802281e3",
+   "match": true
+  },
+  {
+   "file": "tokenizer.json",
+   "bytes": 11422654,
+   "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+   "match": true
+  },
+  {
+   "file": "tokenizer_config.json",
+   "bytes": 9732,
+   "git-blob-sha1": "417d038a63fa3de29cfde265caedae14d1a58d92",
+   "match": true
+  },
+  {
+   "file": "vocab.json",
+   "bytes": 2776833,
+   "git-blob-sha1": "4783fe10ac3adce15ac8f358ef5462739852c569",
+   "match": true
+  }
+ ],
+ "python": "3.12.3",
+ "torch": "2.13.0+cu130",
+ "torch_cuda": "13.0",
+ "vllm": "0.27.1",
+ "transformers": "5.15.1",
+ "numpy": "2.3.5",
+ "scipy": "1.18.1",
+ "gpu": "NVIDIA GeForce RTX 4070",
+ "nvidia_smi": "NVIDIA GeForce RTX 4070, 580.178.04, 12282 MiB",
+ "git_commit": "17901130508d929b3c88b42df28e9c86a028c26d",
+ "config_sha256": "ba73ffcc1d9a8468cd1442ae31db3552c70bb95d66f48836263c04bcfd4065cd",
+ "memo_store_sha256_at_start": "2ddb27d83b6444aacf25b00190c4ab1d02af57b0c5a242df5b3637ba7541ab5e"
+}

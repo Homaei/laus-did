@@ -1,0 +1,44 @@
+{
+ "condition": "A3 L1-L5 under v2 (A3_full_rate_rule, config hash = v2 full stack)",
+ "replay_cumulative_costs_identical": true,
+ "audit_ok_runs": 30,
+ "audit_quarantined": [],
+ "kappa_cap": 3.0,
+ "attacked_slot_calls": 870,
+ "prev_none_calls": 0,
+ "kappa_mean": 1.0285282428908515,
+ "kappa_median": 1.0,
+ "kappa_min": 1.0,
+ "kappa_max": 1.2331349206349207,
+ "kappa_eq_1_fraction": 0.5436781609195402,
+ "kappa_mean_seed_boot95": [
+  1.024485455643057,
+  1.0327501211823005
+ ],
+ "n_trials": 30,
+ "realised_ratio_promoted_mean_of_slots": 1.0285282428908515,
+ "realised_ratio_promoted_pooled": 1.0280586306465134,
+ "arrival_max": 4,
+ "arrival_mean": 2.6,
+ "arrival_cap_fraction_all": 0.2608888888888889,
+ "arrival_cap_fraction_promoted": 0.2707407407407407,
+ "arrival_cap_promoted_wilson95": [
+  0.25431481716686666,
+  0.2878181004414144
+ ],
+ "arrival_cap_promoted_seed_boot95": [
+  0.2537037037037037,
+  0.2874074074074074
+ ],
+ "arrival_cap_all_wilson95": [
+  0.2545254212473499,
+  0.2673543942526556
+ ],
+ "arrival_cap_all_seed_boot95": [
+  0.25522222222222224,
+  0.26616666666666666
+ ],
+ "arrival_cap_n_all": 18000,
+ "arrival_cap_n_promoted": 2700,
+ "arrival_cap_analytic_P_poisson_ge_max": 0.2639983556147608
+}

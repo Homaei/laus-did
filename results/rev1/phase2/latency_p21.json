@@ -1,0 +1,310 @@
+{
+ "n": 20,
+ "mean_ms": 26517.789897939656,
+ "p95_ms": 26546.888321067672,
+ "median_ms": 26519.076745957136,
+ "max_ms": 26609.140685060993,
+ "agree_with_cached_batch10": 14,
+ "rows": [
+  {
+   "ms": 26609.140685060993,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    3,
+    10,
+    1
+   ],
+   "assignment_cached_batch10": [
+    3,
+    10,
+    1
+   ]
+  },
+  {
+   "ms": 26426.60448187962,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    13,
+    7,
+    9
+   ],
+   "assignment_cached_batch10": [
+    13,
+    15,
+    18
+   ]
+  },
+  {
+   "ms": 26489.39639888704,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    5,
+    4,
+    7
+   ],
+   "assignment_cached_batch10": [
+    1,
+    5,
+    4
+   ]
+  },
+  {
+   "ms": 26476.672017015517,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    4,
+    16,
+    19
+   ],
+   "assignment_cached_batch10": [
+    4,
+    16,
+    14
+   ]
+  },
+  {
+   "ms": 26492.10877204314,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    5,
+    7,
+    19
+   ],
+   "assignment_cached_batch10": [
+    5,
+    7,
+    19
+   ]
+  },
+  {
+   "ms": 26490.963984979317,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    5,
+    9,
+    0
+   ],
+   "assignment_cached_batch10": [
+    5,
+    9,
+    0
+   ]
+  },
+  {
+   "ms": 26518.622054951265,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    11,
+    17,
+    6
+   ],
+   "assignment_cached_batch10": [
+    9,
+    11,
+    17
+   ]
+  },
+  {
+   "ms": 26519.531436963007,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    9,
+    11,
+    17
+   ],
+   "assignment_cached_batch10": [
+    9,
+    11,
+    17
+   ]
+  },
+  {
+   "ms": 26511.293706018478,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    9,
+    0,
+    11
+   ],
+   "assignment_cached_batch10": [
+    9,
+    0,
+    11
+   ]
+  },
+  {
+   "ms": 26510.97865519114,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    2,
+    6,
+    18
+   ],
+   "assignment_cached_batch10": [
+    2,
+    6,
+    18
+   ]
+  },
+  {
+   "ms": 26525.941990083084,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    8,
+    12,
+    11
+   ],
+   "assignment_cached_batch10": [
+    11,
+    17,
+    12
+   ]
+  },
+  {
+   "ms": 26516.754169017076,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    17,
+    2,
+    6
+   ],
+   "assignment_cached_batch10": [
+    17,
+    2,
+    6
+   ]
+  },
+  {
+   "ms": 26516.938026063144,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    8,
+    18,
+    3
+   ],
+   "assignment_cached_batch10": [
+    8,
+    18,
+    3
+   ]
+  },
+  {
+   "ms": 26527.291947044432,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    18,
+    10,
+    7
+   ],
+   "assignment_cached_batch10": [
+    18,
+    10,
+    7
+   ]
+  },
+  {
+   "ms": 26529.22921301797,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    1,
+    15,
+    9
+   ],
+   "assignment_cached_batch10": [
+    1,
+    15,
+    9
+   ]
+  },
+  {
+   "ms": 26543.611880857497,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    16,
+    0,
+    14
+   ],
+   "assignment_cached_batch10": [
+    16,
+    0,
+    14
+   ]
+  },
+  {
+   "ms": 26525.76503995806,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    15,
+    1,
+    9
+   ],
+   "assignment_cached_batch10": [
+    15,
+    1,
+    9
+   ]
+  },
+  {
+   "ms": 26542.1075518243,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    5,
+    11,
+    19
+   ],
+   "assignment_cached_batch10": [
+    5,
+    11,
+    19
+   ]
+  },
+  {
+   "ms": 26541.593350935727,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    1,
+    15,
+    14
+   ],
+   "assignment_cached_batch10": [
+    4,
+    12,
+    17
+   ]
+  },
+  {
+   "ms": 26541.252597002313,
+   "reasoning_tokens": 2048,
+   "hit_budget": true,
+   "assignment_batch1": [
+    15,
+    16,
+    8
+   ],
+   "assignment_cached_batch10": [
+    15,
+    16,
+    8
+   ]
+  }
+ ]
+}

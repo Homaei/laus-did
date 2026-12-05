@@ -1,0 +1,279 @@
+{
+ "written": "2026-12-04T09:32:39",
+ "config": "configs/rev1_canonical_v2.json",
+ "reuse": {
+  "Clean undefended": {
+   "file": "results/rev1/phase2/conditions/clean.json",
+   "condition": "clean",
+   "reused": true,
+   "raw_hash_stored": "56159864262701d730bc495c01c0853ce069655f495152f30acb2cf3642b9cf5",
+   "raw_hash_v2": "a4a3cf2424cd8e281e1e1fb7aa1e4add3f85242cbc92198d7086727711ff7864",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A1 undefended": {
+   "file": "results/rev1/phase2/conditions/A1_undefended.json",
+   "condition": "A1_undefended",
+   "reused": true,
+   "raw_hash_stored": "56159864262701d730bc495c01c0853ce069655f495152f30acb2cf3642b9cf5",
+   "raw_hash_v2": "a4a3cf2424cd8e281e1e1fb7aa1e4add3f85242cbc92198d7086727711ff7864",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A1 L1": {
+   "file": "results/rev1/phase2/conditions/A1_L1.json",
+   "condition": "A1_L1",
+   "reused": true,
+   "raw_hash_stored": "492c7d62209eb7478d00966bc1e4adef94c5ef0c307f6082cc3b5f290b92122a",
+   "raw_hash_v2": "cb8fb2b47f7dfbea889afcbd95f05a9d16ef9035c0594609c259cdb915d9cbdc",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A1 L4": {
+   "file": "results/rev1/phase2/conditions/A1_L4.json",
+   "condition": "A1_L4",
+   "reused": true,
+   "raw_hash_stored": "ab23ae51eb1545b703227b583325a274976d4c89ec8f55bcede9b327a5a9a4a6",
+   "raw_hash_v2": "ec39de2c73f8ea63b28d490a1c43cb5aa6f0c4bbfe806af2cd5881a6305c0676",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A1 L1,L4": {
+   "file": "results/rev1/phase2/conditions/A1_L1_L4.json",
+   "condition": "A1_L1_L4",
+   "reused": true,
+   "raw_hash_stored": "a79f0ec4e67af252432592c59515c89906dd370704763a11eb01fbdf3d4402c4",
+   "raw_hash_v2": "04f075e0676233253a1d3e73acb5d5a47d282f956d7dbd349dea5c11229987c4",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A2 L1": {
+   "file": "results/rev1/phase2/conditions/A2_L1.json",
+   "condition": "A2_L1",
+   "reused": true,
+   "raw_hash_stored": "492c7d62209eb7478d00966bc1e4adef94c5ef0c307f6082cc3b5f290b92122a",
+   "raw_hash_v2": "cb8fb2b47f7dfbea889afcbd95f05a9d16ef9035c0594609c259cdb915d9cbdc",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A2 L1,L2": {
+   "file": "results/rev1/phase2/conditions/A2_L1_L2.json",
+   "condition": "A2_L1_L2",
+   "reused": true,
+   "raw_hash_stored": "8911bd4fab59101b297b2265abd2d5056fe39077abc65025177e086dddf99b3e",
+   "raw_hash_v2": "fc4bceade74e41c64b8518b04db0182f445d5ce00e8875d708e53ef384696c78",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A3 L1,L2": {
+   "file": "results/rev1/phase2/conditions/A3_L1_L2.json",
+   "condition": "A3_L1_L2",
+   "reused": true,
+   "raw_hash_stored": "8911bd4fab59101b297b2265abd2d5056fe39077abc65025177e086dddf99b3e",
+   "raw_hash_v2": "fc4bceade74e41c64b8518b04db0182f445d5ce00e8875d708e53ef384696c78",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A3 L1-L5": {
+   "file": "results/rev1/phase2/conditions/A3_full_rate_rule.json",
+   "condition": "A3_full_rate_rule",
+   "reused": true,
+   "raw_hash_stored": "57501437f76fae843f59b510b06ab4b192c8b900ec8db1b42c44c1c2facca27e",
+   "raw_hash_v2": "57501437f76fae843f59b510b06ab4b192c8b900ec8db1b42c44c1c2facca27e",
+   "raw_hash_match": true,
+   "accepted": true
+  },
+  "A4 surrogate L1-L5": {
+   "file": "results/rev1/phase2/conditions/A4_full_rate_rule.json",
+   "condition": "A4_full_rate_rule",
+   "reused": true,
+   "raw_hash_stored": "57501437f76fae843f59b510b06ab4b192c8b900ec8db1b42c44c1c2facca27e",
+   "raw_hash_v2": "57501437f76fae843f59b510b06ab4b192c8b900ec8db1b42c44c1c2facca27e",
+   "raw_hash_match": true,
+   "accepted": true
+  },
+  "Duty A2 L1-L5": {
+   "file": "results/rev1/phase2/conditions/DutyA2_full_rate_rule.json",
+   "condition": "DutyA2_full_rate_rule",
+   "reused": true,
+   "raw_hash_stored": "57501437f76fae843f59b510b06ab4b192c8b900ec8db1b42c44c1c2facca27e",
+   "raw_hash_v2": "57501437f76fae843f59b510b06ab4b192c8b900ec8db1b42c44c1c2facca27e",
+   "raw_hash_match": true,
+   "accepted": true
+  },
+  "A2 kappa 1": {
+   "file": "results/rev1/phase2/conditions/A2_kappa_1.json",
+   "condition": "A2_kappa_1",
+   "reused": true,
+   "raw_hash_stored": "6d02bbc7ee3efa5c2edb571d94197dbc9dc80af737ff78a962c4beb9770a8acb",
+   "raw_hash_v2": "e9507924f7e1c2d882178f5e54726717ab7f1452b2a6c6a2db0afcb44d8bfc8f",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A2 kappa 1.01": {
+   "file": "results/rev1/phase2/conditions/A2_kappa_1.01.json",
+   "condition": "A2_kappa_1.01",
+   "reused": true,
+   "raw_hash_stored": "32803cce3ed6dfeccd899b6611242ed30eebd6e19a9d03fc0645f00d90a9fb77",
+   "raw_hash_v2": "cd31884a6c29dee1964fa3b4b0b8358cf4f43dec48d90ede75c85bf65427b744",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A2 kappa 1.02": {
+   "file": "results/rev1/phase2/conditions/A2_kappa_1.02.json",
+   "condition": "A2_kappa_1.02",
+   "reused": true,
+   "raw_hash_stored": "08997026a8349c88670e8f0a3d6c4094a0f8ce2fa1630118b01863be3cd04630",
+   "raw_hash_v2": "1aae78408d29a2b9f0b34e79c06950024611b26703c74266639d318fa5758eba",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A2 kappa 1.0262": {
+   "file": "results/rev1/phase2/conditions/A2_kappa_1.0262.json",
+   "condition": "A2_kappa_1.0262",
+   "reused": true,
+   "raw_hash_stored": "8aa901fad76aca99fe55ef991a43156fa335faa8575f772c01cad9a91bc50fdf",
+   "raw_hash_v2": "766908865adc5177d3bab5ebc187a11dd291c039c20f6c134ae3f28c711d4f69",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A2 kappa 1.05": {
+   "file": "results/rev1/phase2/conditions/A2_kappa_1.05.json",
+   "condition": "A2_kappa_1.05",
+   "reused": true,
+   "raw_hash_stored": "5ccb0af753674dd5e1ca3d02653ab2c06ab9078194efee336ef35bf6e48b9e1e",
+   "raw_hash_v2": "fae1943ba6c5e38592af9dcf1f65a1cf204586d332870af47ec341c0af8fabb0",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A2 kappa 1.2": {
+   "file": "results/rev1/phase2/conditions/A2_kappa_1.2.json",
+   "condition": "A2_kappa_1.2",
+   "reused": true,
+   "raw_hash_stored": "4db762dc837a775253b70709163038d8333f7df87cfd71d7a6509d756f48d738",
+   "raw_hash_v2": "2ae630c69632500765894379a818f112f08dc31ed249cf56f69e4e400a1c9bfd",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A2 kappa 1.5": {
+   "file": "results/rev1/phase2/conditions/A2_kappa_1.5.json",
+   "condition": "A2_kappa_1.5",
+   "reused": true,
+   "raw_hash_stored": "c2d4183fd28b20976c204188141e701ecb36ec2667755dce17135dc950356f66",
+   "raw_hash_v2": "c05e0fe82ae99eec8f5f32564518fab0d4086edd6ceb9bc5b650fb920c555f15",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  },
+  "A2 kappa 3": {
+   "file": "results/rev1/phase2/conditions/A2_kappa_3.json",
+   "condition": "A2_kappa_3",
+   "reused": true,
+   "raw_hash_stored": "8911bd4fab59101b297b2265abd2d5056fe39077abc65025177e086dddf99b3e",
+   "raw_hash_v2": "fc4bceade74e41c64b8518b04db0182f445d5ce00e8875d708e53ef384696c78",
+   "raw_hash_match": false,
+   "l5_normalised_hash_match": true,
+   "replay_identical": true,
+   "replay_differing_fields": [],
+   "accepted": true
+  }
+ },
+ "weighted_ablation": {
+  "A3": "results/rev1/phase2/conditions/A3_full.json",
+  "A4 surrogate": "results/rev1/phase2/conditions/A4_full.json",
+  "A4 policy-exact": "results/rev1/phase2/conditions/A4_batched.json",
+  "Duty A2": "results/rev1/phase2/conditions/DutyA2_full.json",
+  "Clean defended": "results/rev1/phase2/conditions/clean_full.json"
+ },
+ "run": {
+  "A1 L1,L5": {
+   "file": "results/rev1/phase2_v2/conditions/A1_L1_L5__v2.json",
+   "condition": "A1_L1_L5__v2",
+   "config_hash": "8deedc24d341c0830eaa9e7d2effc90b0efa45867ba56f34bac390596cdcd29f"
+  },
+  "A2 L1,L2,L5": {
+   "file": "results/rev1/phase2_v2/conditions/A2_L1_L2_L5__v2.json",
+   "condition": "A2_L1_L2_L5__v2",
+   "config_hash": "c06089459abb0908ca56061b6789f1287e0f998f9036e05f8823f8a0fa3730b1"
+  },
+  "A2 L1-L5": {
+   "file": "results/rev1/phase2_v2/conditions/A2_full__v2.json",
+   "condition": "A2_full__v2",
+   "config_hash": "57501437f76fae843f59b510b06ab4b192c8b900ec8db1b42c44c1c2facca27e"
+  },
+  "A_mem L1-L5": {
+   "file": "results/rev1/phase2_v2/conditions/Amem_full__v2.json",
+   "condition": "Amem_full__v2",
+   "config_hash": "57501437f76fae843f59b510b06ab4b192c8b900ec8db1b42c44c1c2facca27e"
+  },
+  "Clean defended": {
+   "file": "results/rev1/phase2_v2/conditions/clean_full__v2.json",
+   "condition": "clean_full__v2",
+   "config_hash": "57501437f76fae843f59b510b06ab4b192c8b900ec8db1b42c44c1c2facca27e"
+  },
+  "A2 L1-L5 onset t=10": {
+   "file": "results/rev1/phase2_v2/conditions/A2_full_t10__v2.json",
+   "condition": "A2_full_t10__v2",
+   "config_hash": "3f1095ff9af25566ef9652742ff2ff24c65f3953848fcd5260bf77b46efeb499"
+  },
+  "A3 L1-L5 onset t=10": {
+   "file": "results/rev1/phase2_v2/conditions/A3_full_t10__v2.json",
+   "condition": "A3_full_t10__v2",
+   "config_hash": "3f1095ff9af25566ef9652742ff2ff24c65f3953848fcd5260bf77b46efeb499"
+  },
+  "Duty A2 undefended": {
+   "file": "results/rev1/phase2_v2/conditions/DutyA2_undefended__v2.json",
+   "condition": "DutyA2_undefended__v2",
+   "config_hash": "a4a3cf2424cd8e281e1e1fb7aa1e4add3f85242cbc92198d7086727711ff7864"
+  },
+  "A4 policy-exact": {
+   "file": "results/rev1/phase2_v2/conditions/A4_batched__v2.json",
+   "condition": "A4_batched__v2",
+   "config_hash": "57501437f76fae843f59b510b06ab4b192c8b900ec8db1b42c44c1c2facca27e"
+  }
+ }
+}

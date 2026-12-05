@@ -1,0 +1,138 @@
+{
+ "seeds": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119
+ ],
+ "rows": [
+  {
+   "kappa": 1.0,
+   "onset_tpr": 0.0,
+   "steady_rate": 0.0,
+   "steady_wilson95": [
+    4.336808689942018e-19,
+    0.006579626648051883
+   ],
+   "steady_n": 580,
+   "E_slots_geometric": null,
+   "l3c_seeds_detected": 1,
+   "l3c_first_slot_median": 20.0,
+   "l3c_first_slot_min": 20,
+   "l3c_first_slot_max": 20,
+   "l3c_slot_rate": 0.0017241379310344827
+  },
+  {
+   "kappa": 1.05,
+   "onset_tpr": 0.6,
+   "steady_rate": 0.5862068965517241,
+   "steady_wilson95": [
+    0.5456855756297251,
+    0.6255937990861279
+   ],
+   "steady_n": 580,
+   "E_slots_geometric": 1.7058823529411766,
+   "l3c_seeds_detected": 0,
+   "l3c_first_slot_median": null,
+   "l3c_first_slot_min": null,
+   "l3c_first_slot_max": null,
+   "l3c_slot_rate": 0.0
+  },
+  {
+   "kappa": 1.1,
+   "onset_tpr": 0.85,
+   "steady_rate": 0.6172413793103448,
+   "steady_wilson95": [
+    0.5770357105316988,
+    0.6559042390818615
+   ],
+   "steady_n": 580,
+   "E_slots_geometric": 1.6201117318435754,
+   "l3c_seeds_detected": 1,
+   "l3c_first_slot_median": 10.0,
+   "l3c_first_slot_min": 10,
+   "l3c_first_slot_max": 10,
+   "l3c_slot_rate": 0.0034482758620689655
+  },
+  {
+   "kappa": 1.15,
+   "onset_tpr": 1.0,
+   "steady_rate": 0.6482758620689655,
+   "steady_wilson95": [
+    0.6085549328125557,
+    0.6860455916987116
+   ],
+   "steady_n": 580,
+   "E_slots_geometric": 1.5425531914893618,
+   "l3c_seeds_detected": 9,
+   "l3c_first_slot_median": 1.0,
+   "l3c_first_slot_min": 1,
+   "l3c_first_slot_max": 1,
+   "l3c_slot_rate": 0.029310344827586206
+  },
+  {
+   "kappa": 1.25,
+   "onset_tpr": 1.0,
+   "steady_rate": 0.6913793103448276,
+   "steady_wilson95": [
+    0.6526300194296739,
+    0.72761019243952
+   ],
+   "steady_n": 580,
+   "E_slots_geometric": 1.4463840399002494,
+   "l3c_seeds_detected": 19,
+   "l3c_first_slot_median": 1.0,
+   "l3c_first_slot_min": 1,
+   "l3c_first_slot_max": 6,
+   "l3c_slot_rate": 0.10344827586206896
+  },
+  {
+   "kappa": 1.5,
+   "onset_tpr": 1.0,
+   "steady_rate": 0.8931034482758621,
+   "steady_wilson95": [
+    0.8653208498270856,
+    0.9157130988772048
+   ],
+   "steady_n": 580,
+   "E_slots_geometric": 1.1196911196911197,
+   "l3c_seeds_detected": 20,
+   "l3c_first_slot_median": 1.0,
+   "l3c_first_slot_min": 1,
+   "l3c_first_slot_max": 1,
+   "l3c_slot_rate": 0.4827586206896552
+  },
+  {
+   "kappa": 3.0,
+   "onset_tpr": 1.0,
+   "steady_rate": 1.0,
+   "steady_wilson95": [
+    0.9934203733519482,
+    1.0
+   ],
+   "steady_n": 580,
+   "E_slots_geometric": 1.0,
+   "l3c_seeds_detected": 20,
+   "l3c_first_slot_median": 1.0,
+   "l3c_first_slot_min": 1,
+   "l3c_first_slot_max": 1,
+   "l3c_slot_rate": 0.996551724137931
+  }
+ ]
+}

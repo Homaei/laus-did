@@ -1,0 +1,58 @@
+[2026-12-04T09:32:09] verify Clean undefended: raw False norm True replay True -> True
+[2026-12-04T09:32:10] verify A1 undefended: raw False norm True replay True -> True
+[2026-12-04T09:32:11] verify A1 L1: raw False norm True replay True -> True
+[2026-12-04T09:32:11] verify A1 L4: raw False norm True replay True -> True
+[2026-12-04T09:32:12] verify A1 L1,L4: raw False norm True replay True -> True
+[2026-12-04T09:32:13] verify A2 L1: raw False norm True replay True -> True
+[2026-12-04T09:32:13] verify A2 L1,L2: raw False norm True replay True -> True
+[2026-12-04T09:32:14] verify A3 L1,L2: raw False norm True replay True -> True
+[2026-12-04T09:32:14] verify A3 L1-L5: raw True norm None replay None -> True
+[2026-12-04T09:32:14] verify A4 surrogate L1-L5: raw True norm None replay None -> True
+[2026-12-04T09:32:14] verify Duty A2 L1-L5: raw True norm None replay None -> True
+[2026-12-04T09:32:15] verify A2 kappa 1: raw False norm False replay True -> False
+[2026-12-04T09:32:16] verify A2 kappa 1.01: raw False norm True replay True -> True
+[2026-12-04T09:32:16] verify A2 kappa 1.02: raw False norm True replay True -> True
+[2026-12-04T09:32:17] verify A2 kappa 1.0262: raw False norm True replay True -> True
+[2026-12-04T09:32:18] verify A2 kappa 1.05: raw False norm True replay True -> True
+[2026-12-04T09:32:19] verify A2 kappa 1.2: raw False norm True replay True -> True
+[2026-12-04T09:32:19] verify A2 kappa 1.5: raw False norm True replay True -> True
+[2026-12-04T09:32:20] verify A2 kappa 3: raw False norm False replay True -> False
+[2026-12-04T09:32:20] STOP: a reuse candidate is not identical under v2
+[2026-12-04T09:32:28] verify Clean undefended: raw False norm True replay True -> True
+[2026-12-04T09:32:29] verify A1 undefended: raw False norm True replay True -> True
+[2026-12-04T09:32:29] verify A1 L1: raw False norm True replay True -> True
+[2026-12-04T09:32:30] verify A1 L4: raw False norm True replay True -> True
+[2026-12-04T09:32:31] verify A1 L1,L4: raw False norm True replay True -> True
+[2026-12-04T09:32:31] verify A2 L1: raw False norm True replay True -> True
+[2026-12-04T09:32:32] verify A2 L1,L2: raw False norm True replay True -> True
+[2026-12-04T09:32:33] verify A3 L1,L2: raw False norm True replay True -> True
+[2026-12-04T09:32:33] verify A3 L1-L5: raw True norm None replay None -> True
+[2026-12-04T09:32:33] verify A4 surrogate L1-L5: raw True norm None replay None -> True
+[2026-12-04T09:32:33] verify Duty A2 L1-L5: raw True norm None replay None -> True
+[2026-12-04T09:32:34] verify A2 kappa 1: raw False norm True replay True -> True
+[2026-12-04T09:32:35] verify A2 kappa 1.01: raw False norm True replay True -> True
+[2026-12-04T09:32:35] verify A2 kappa 1.02: raw False norm True replay True -> True
+[2026-12-04T09:32:36] verify A2 kappa 1.0262: raw False norm True replay True -> True
+[2026-12-04T09:32:37] verify A2 kappa 1.05: raw False norm True replay True -> True
+[2026-12-04T09:32:38] verify A2 kappa 1.2: raw False norm True replay True -> True
+[2026-12-04T09:32:38] verify A2 kappa 1.5: raw False norm True replay True -> True
+[2026-12-04T09:32:39] verify A2 kappa 3: raw False norm True replay True -> True
+[2026-12-04T09:32:46] start A1_L1_L5__v2 (A1 L1,L5)
+[2026-12-04T09:32:47] done A1_L1_L5__v2: 1 s, new decodes 0, hits 90
+[2026-12-04T09:32:47] start A2_L1_L2_L5__v2 (A2 L1,L2,L5)
+[2026-12-04T09:32:48] done A2_L1_L2_L5__v2: 1 s, new decodes 0, hits 88
+[2026-12-04T09:32:48] start A2_full__v2 (A2 L1-L5)
+[2026-12-04T09:32:49] done A2_full__v2: 1 s, new decodes 0, hits 88
+[2026-12-04T09:32:49] start Amem_full__v2 (A_mem L1-L5)
+[2026-12-04T09:38:01] done Amem_full__v2: 312 s, new decodes 8, hits 889
+[2026-12-04T09:38:01] start clean_full__v2 (Clean defended)
+[2026-12-04T09:38:02] done clean_full__v2: 1 s, new decodes 0, hits 897
+[2026-12-04T09:38:02] start A2_full_t10__v2 (A2 L1-L5 onset t=10)
+[2026-12-04T09:39:15] done A2_full_t10__v2: 73 s, new decodes 4, hits 413
+[2026-12-04T09:39:15] start A3_full_t10__v2 (A3 L1-L5 onset t=10)
+[2026-12-04T10:11:51] done A3_full_t10__v2: 1956 s, new decodes 303, hits 582
+[2026-12-04T10:11:51] start DutyA2_undefended__v2 (Duty A2 undefended)
+[2026-12-04T11:26:24] done DutyA2_undefended__v2: 4473 s, new decodes 750, hits 150
+[2026-12-04T11:26:24] start A4_batched__v2 (A4 policy-exact)
+[2026-12-04T16:57:13] done A4_batched__v2: 19849 s, new decodes 3844, hits 4013
+[2026-12-04T16:57:13] v2 runs finished
